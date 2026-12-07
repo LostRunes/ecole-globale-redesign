@@ -1,0 +1,17 @@
+{
+  "name": "ecole-globale-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fast, SEO-ready static rebuild of the Ecole Globale International Girls' School website (redesign concept).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:local": "node scripts/build.mjs --local",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "preview": "node scripts/serve.mjs 8080"
+  },
+  "devDependencies": {
+    "lighthouse": "^12.0.0"
+  },
+  "engines": { "node": ">=18" }
+}
