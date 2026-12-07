@@ -13,5 +13,5 @@
   "devDependencies": {
     "lighthouse": "^12.0.0"
   },
-  "engines": { "node": ">=18" }
+  "engines": { "node": "22.x" }
 }

@@ -6,9 +6,16 @@ const media = JSON.parse(readFileSync(new URL('./data/media.json', import.meta.u
 // SITE_URL decides canonical URLs, og:url and the sitemap. Production would set
 // SITE_URL=https://www.ecoleglobale.com and BASE_PATH=/ ; the demo deploy uses GitHub Pages.
 // `--local` builds for http://localhost:8080/ (npm run build:local).
+// On Vercel the site is served from the domain root; canonicals use the production domain.
 const local = process.argv.includes('--local');
-const base = local ? '/' : process.env.BASE_PATH ?? '/ecole-globale-redesign/';
-const url = (local ? 'http://localhost:8080' : process.env.SITE_URL ?? 'https://lostrunes.github.io/ecole-globale-redesign').replace(/\/$/, '');
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const defaults = local
+  ? { base: '/', url: 'http://localhost:8080' }
+  : vercelHost
+    ? { base: '/', url: `https://${vercelHost}` }
+    : { base: '/ecole-globale-redesign/', url: 'https://lostrunes.github.io/ecole-globale-redesign' };
+const base = process.env.BASE_PATH ?? defaults.base;
+const url = (process.env.SITE_URL ?? defaults.url).replace(/\/$/, '');
 
 export const SITE = {
   name: "Ecole Globale International Girls' School",
