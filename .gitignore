@@ -1,0 +1,6 @@
+.env
+node_modules/
+dist/
+.lighthouse/
+image.png
+*.log
