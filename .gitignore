@@ -4,3 +4,4 @@ dist/
 .lighthouse/
 image.png
 *.log
+report/internshala-reply.txt

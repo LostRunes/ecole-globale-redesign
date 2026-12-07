@@ -190,7 +190,7 @@ main>.section:not(:first-child){content-visibility:auto;contain-intrinsic-size:a
 .aside{position:sticky;top:96px;display:grid;gap:20px}
 .aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
 .aside-box h2{font-size:1.3rem}
-.aside .enquiry{box-shadow:none;border:1px solid var(--line);padding:22px}
+.aside .enquiry{box-shadow:none;border:0;padding:0}
 .related{list-style:none;padding:0;margin:0;display:grid;gap:4px}
 .related a{display:block;padding:8px 0;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
 .table-wrap{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:#fff}
